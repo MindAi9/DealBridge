@@ -1,0 +1,6 @@
+{
+  "name": "DealBridge - Influencer Marketing Platform",
+  "description": "Where Brands Meet the Right Creators. Discover creators, build meaningful partnerships and manage influencer campaigns through one streamlined platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
